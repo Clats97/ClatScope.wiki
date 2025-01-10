@@ -21,7 +21,7 @@ Dependencies
 Install Steps
 * Clone or download the repository.
 * Install dependencies: 
-pip install -r requirements.txt
+pip install (insert library name here)
 * Run the script: 
 python clatscope_info_tool.py
 
