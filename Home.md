@@ -24,4 +24,5 @@ Install Steps
 pip install (insert library name here)
 * Run the script: 
 python clatscope_info_tool.py
+* Enter API keys for GCS & HIBP
 
